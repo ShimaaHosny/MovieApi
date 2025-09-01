@@ -1,0 +1,23 @@
+<div class="container">
+<div class="grid grid-cols-4 gap-4 ">
+  @for (item of datalist(); track $index) {
+
+<div class="">
+  <a href="#">
+      <img class="w-full" [src]=" imgSrc+item.poster_path" alt="{{item.title}}"/>
+    </a>
+    <div class="">
+      <a href="#">
+        <h5 class="">{{item.title}}</h5>
+      </a>
+      <p class="">
+       {{item.overview}}
+      </p>
+    </div>
+  </div>
+  }
+  
+ 
+</div>
+
+</div>
